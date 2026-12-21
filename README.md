@@ -60,6 +60,13 @@ Beyond auth, I also work with bcrypt, OTP flows, and XSS and CSRF protection.
 | CoWork | Multi-tenant booking API with conflict detection and refunds | FastAPI, SQLAlchemy, JWT, Docker |
 | CNN–KAN | Liver ultrasound classifier, 97.76% accuracy, Grad-CAM explainability | PyTorch, ResNet18 |
 
+### Contribution graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shrabon23103039/shrabon23103039/output/github-snake-dark.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/shrabon23103039/shrabon23103039/output/github-snake.svg" width="100%">
+</picture>
+
 ### Top languages
 
 <picture>
