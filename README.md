@@ -1,79 +1,94 @@
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="Shrabon Biswas, full-stack developer and AI/ML engineer" src="assets/hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img alt="Shrabon Biswas — Full-Stack Developer and AI/ML Engineer" src="assets/hero-dark.svg" width="100%">
 </picture>
 
-## Hi, I'm Shrabon
+<br>
 
-I write full-stack apps, backend APIs and ML models. Most of my code is TypeScript and Python, and I care about auth, testing and shipping things that run in Docker.
+# Shrabon Biswas
 
-### Languages and tools
+### Full-Stack Developer · AI/ML Engineer
 
-**Languages**<br>
-<img src="https://skillicons.dev/icons?i=ts,js,py,html,css" alt="TypeScript, JavaScript, Python, HTML, CSS" />
+I build full-stack apps, backend APIs, and ML models. Most of my code is TypeScript and Python, with a focus on authentication, testing, and shipping software that runs in Docker.
 
-**Frontend**<br>
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind" alt="Next.js, React, Tailwind CSS" />
+</div>
 
-**Backend**<br>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django" alt="Node.js, Express, FastAPI, Django" />
+---
 
-**Databases**<br>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase" alt="PostgreSQL, MongoDB, MySQL, Supabase" />
+## About
 
-**ML**<br>
-<img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" />
+I'm interested in building dependable software and applying machine learning to practical problems.
 
-**DevOps**<br>
-<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel,netlify" alt="Docker, Git, GitHub, GitHub Actions, Vercel, Netlify" />
+- **Web engineering:** building full-stack applications, APIs, and responsive interfaces.
+- **AI/ML:** experimenting with model development, inference, and applied machine learning.
+- **Engineering practices:** authentication, testing, and containerized development.
 
-### How I write backend code
+## Tech stack
 
-Cookie-based JWT auth with rate limiting, the pattern behind my API projects:
+<div align="center">
 
-```ts
-import { Request, Response, NextFunction } from "express";
-import rateLimit from "express-rate-limit";
-import jwt from "jsonwebtoken";
+**Languages**
 
-export const limiter = rateLimit({ windowMs: 15 * 60 * 1000, limit: 100 });
+<img src="https://skillicons.dev/icons?i=ts,js,python,html,css" alt="TypeScript, JavaScript, Python, HTML, CSS">
 
-export function requireAuth(req: Request, res: Response, next: NextFunction) {
-  try {
-    req.user = jwt.verify(req.cookies.token, process.env.JWT_SECRET!);
-    next();
-  } catch {
-    res.status(401).json({ error: "unauthorized" });
-  }
-}
-```
+**Frontend**
 
-Beyond auth, I also work with bcrypt, OTP flows, and XSS and CSRF protection.
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind" alt="Next.js, React, Tailwind CSS">
 
-### Projects
+**Backend**
 
-| Repo | What it is | Built with |
-|---|---|---|
-| [NeuralForge](https://github.com/shrabon23103039/NeuralForge) | TypeScript project | TypeScript |
-| CrisisDesk AI | Emergency report API: AI classification, duplicate detection, rate limiting, tests, Docker | Node.js, Express, PostgreSQL, Gemini |
-| Nirapod | Emergency response app with a live incident map | Next.js, TypeScript, Supabase, Leaflet |
-| CoWork | Multi-tenant booking API with conflict detection and refunds | FastAPI, SQLAlchemy, JWT, Docker |
-| CNN–KAN | Liver ultrasound classifier, 97.76% accuracy, Grad-CAM explainability | PyTorch, ResNet18 |
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django" alt="Node.js, Express, FastAPI, Django">
 
-### Contribution graph
+**Databases & ML**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase,pytorch" alt="PostgreSQL, MongoDB, MySQL, Supabase, PyTorch">
+
+**Tools & DevOps**
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel,netlify" alt="Docker, Git, GitHub, GitHub Actions, Vercel, Netlify">
+
+</div>
+
+## Selected projects
+
+- **[NeuralForge](https://github.com/shrabon23103039/NeuralForge)** — TypeScript project.
+- **CrisisDesk AI** — Emergency report API with AI classification, duplicate detection, rate limiting, tests, and Docker. **Stack:** Node.js, Express, PostgreSQL, Gemini.
+- **Nirapod** — Emergency response app with a live incident map. **Stack:** Next.js, TypeScript, Supabase, Leaflet.
+- **CoWork** — Multi-tenant booking API with conflict detection and refunds. **Stack:** FastAPI, SQLAlchemy, JWT, Docker.
+- **CNN–KAN** — Liver ultrasound classifier with 97.76% accuracy and Grad-CAM explainability. **Stack:** PyTorch, ResNet18.
+
+## GitHub activity
+
+<div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shrabon23103039/shrabon23103039/output/github-snake-dark.svg">
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/shrabon23103039/shrabon23103039/output/github-snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shrabon23103039&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=00000000&amp;text_color=c9d1d9&amp;title_color=79c0ff&amp;icon_color=79c0ff">
+  <img src="https://github-readme-stats.vercel.app/api?username=shrabon23103039&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=00000000&amp;text_color=24292f&amp;title_color=0550ae&amp;icon_color=0550ae" width="100%" alt="GitHub statistics">
 </picture>
-
-### Top languages
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shrabon23103039&layout=compact&hide_border=true&bg_color=00000000&text_color=c9d1d9&title_color=79c0ff">
-  <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrabon23103039&layout=compact&hide_border=true&bg_color=00000000&text_color=24292f&title_color=0550ae">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shrabon23103039&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;text_color=c9d1d9&amp;title_color=79c0ff">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrabon23103039&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;text_color=24292f&amp;title_color=0550ae" width="100%" alt="Most used languages">
 </picture>
 
-### Contact
+</div>
 
-[Portfolio](https://shrabon-portfolio-psi.vercel.app) / [LinkedIn](https://www.linkedin.com/in/shrabon) / [Email](mailto:23103039@iubat.edu)
+## Let's connect
+
+I'm interested in collaborating on meaningful software projects and connecting with people working in full-stack development and AI/ML.
+
+- **GitHub:** [@shrabon23103039](https://github.com/shrabon23103039)
+- **Portfolio:** [shrabon-portfolio-psi.vercel.app](https://shrabon-portfolio-psi.vercel.app)
+- **LinkedIn:** [linkedin.com/in/shrabon](https://www.linkedin.com/in/shrabon)
+- **Email:** [23103039@iubat.edu](mailto:23103039@iubat.edu)
+
+---
+
+<div align="center">
+
+*Thanks for visiting. Feel free to explore my repositories and reach out.*
+
+</div>
